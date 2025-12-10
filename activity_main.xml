@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Калькулятор прибутку СЕС"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Ввідні параметри" />
+
+        <!-- Середня потужність -->
+        <EditText
+            android:id="@+id/etPower"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Середня потужність P (МВт)"
+            android:inputType="numberDecimal" />
+
+        <!-- Похибка прогнозу -->
+        <EditText
+            android:id="@+id/etSigma"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Середньоквадратична похибка σ (МВт)"
+            android:inputType="numberDecimal" />
+
+        <!-- Тариф -->
+        <EditText
+            android:id="@+id/etPrice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Ціна електроенергії (грн/кВт·год)"
+            android:inputType="numberDecimal" />
+
+        <!-- Кнопка -->
+        <Button
+            android:id="@+id/btnCalculate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Розрахувати" />
+
+        <!-- Результати -->
+        <TextView
+            android:id="@+id/tvResults"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:fontFamily="monospace"
+            android:text="Результати з’являться тут"
+            android:textSize="14sp" />
+
+    </LinearLayout>
+</ScrollView>
